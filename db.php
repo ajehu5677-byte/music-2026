@@ -10,4 +10,4 @@ mysqli_real_connect(
     (int)(getenv("DB_PORT") ?: 4000),
     null,
     MYSQLI_CLIENT_SSL
-)
+);
